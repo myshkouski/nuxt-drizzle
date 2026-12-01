@@ -263,11 +263,11 @@ importers:
         specifier: ^1.2.121
         version: 1.2.162
       '@nitro-drizzle/fixtures-blog-api-legacy-layer':
-        specifier: github:myshkouski/nitro-drizzle#1549790aee69b83786cd3975896d7072cf89b580&path:fixtures/blog-api-legacy/layers/api
-        version: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580#path:fixtures/blog-api-legacy/layers/api
+        specifier: github:myshkouski/nitro-drizzle#main&path:fixtures/blog-api-legacy/layers/api
+        version: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3#path:fixtures/blog-api-legacy/layers/api
       '@nitro-drizzle/fixtures-sample-data':
-        specifier: github:myshkouski/nitro-drizzle#1549790aee69b83786cd3975896d7072cf89b580&path:fixtures/sample-data
-        version: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580#path:fixtures/sample-data
+        specifier: github:myshkouski/nitro-drizzle#main&path:fixtures/sample-data
+        version: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3#path:fixtures/sample-data
       '@nuxt/ui':
         specifier: ^4.10.0
         version: 4.13.1(3574f51a0b3680aff8c395acaf9f2ed4)
@@ -1004,12 +1004,12 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2
 
-  '@nitro-drizzle/fixtures-blog-api-legacy-layer@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580#path:fixtures/blog-api-legacy/layers/api':
-    resolution: {gitHosted: true, integrity: sha512-A9xutXfrzfKi5DkCX5L2GUcNUwPQ3ItG4klZdiAILg1YtoBaF809VFzib6L9w7mwP8l/mwCBuoEO5hZzZGgtkw==, path: fixtures/blog-api-legacy/layers/api, tarball: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580}
+  '@nitro-drizzle/fixtures-blog-api-legacy-layer@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3#path:fixtures/blog-api-legacy/layers/api':
+    resolution: {gitHosted: true, integrity: sha512-BhDeAFusB/TbbxCEZyZbds7XHt+oKp8vb3IIXPSWohmdWj2yZJVj9zT0JyHdxc5BnFBOqldK5oI7ATjPXcHCkg==, path: fixtures/blog-api-legacy/layers/api, tarball: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3}
     version: 0.1.0
 
-  '@nitro-drizzle/fixtures-sample-data@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580#path:fixtures/sample-data':
-    resolution: {gitHosted: true, integrity: sha512-A9xutXfrzfKi5DkCX5L2GUcNUwPQ3ItG4klZdiAILg1YtoBaF809VFzib6L9w7mwP8l/mwCBuoEO5hZzZGgtkw==, path: fixtures/sample-data, tarball: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580}
+  '@nitro-drizzle/fixtures-sample-data@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3#path:fixtures/sample-data':
+    resolution: {gitHosted: true, integrity: sha512-BhDeAFusB/TbbxCEZyZbds7XHt+oKp8vb3IIXPSWohmdWj2yZJVj9zT0JyHdxc5BnFBOqldK5oI7ATjPXcHCkg==, path: fixtures/sample-data, tarball: https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3}
     version: 0.0.0
 
   '@nodelib/fs.scandir@2.1.5':
@@ -2976,8 +2976,8 @@ packages:
     resolution: {integrity: sha512-J7JAMtFcCrE9/5BtnexA+iyxoZB23YYmY0UHxtAyYMt531pex700+phkJ0ofqczoJAzBYVo10ZivEkKgq/7dSQ==}
     engines: {bare: '>=1.20.0'}
 
-  bare-events@2.10.1:
-    resolution: {integrity: sha512-PELPVE1Jn9siUNujZwOnEd2jlGnprPPwpdIRyp/u5jl36goJ+9zP6shQadrZCaaf19AaqQiXZKi3aFYJg9krgA==}
+  bare-events@2.10.2:
+    resolution: {integrity: sha512-0ztZmAVHMID0CDy0ubK19kSKm6SmCGkeQbefrl9EIKn/rU6RmbtSMRvxtGaq+1oWyRlZIsQPmLMpotluyOSazg==}
     peerDependencies:
       bare-abort-controller: '*'
     peerDependenciesMeta:
@@ -6904,9 +6904,9 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@nitro-drizzle/fixtures-blog-api-legacy-layer@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580#path:fixtures/blog-api-legacy/layers/api': {}
+  '@nitro-drizzle/fixtures-blog-api-legacy-layer@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3#path:fixtures/blog-api-legacy/layers/api': {}
 
-  '@nitro-drizzle/fixtures-sample-data@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/1549790aee69b83786cd3975896d7072cf89b580#path:fixtures/sample-data': {}
+  '@nitro-drizzle/fixtures-sample-data@https://codeload.github.com/myshkouski/nitro-drizzle/tar.gz/04a74ea7d68804324f6d3b63805c0056535f6ca3#path:fixtures/sample-data': {}
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
@@ -9363,13 +9363,13 @@ snapshots:
 
   bare-buffer@3.7.4: {}
 
-  bare-events@2.10.1: {}
+  bare-events@2.10.2: {}
 
   bare-fs@4.8.8(bare-buffer@3.7.4):
     dependencies:
-      bare-events: 2.10.1
+      bare-events: 2.10.2
       bare-path: 3.1.3
-      bare-stream: 2.13.4(bare-buffer@3.7.4)(bare-events@2.10.1)
+      bare-stream: 2.13.4(bare-buffer@3.7.4)(bare-events@2.10.2)
       bare-url: 2.5.8
     optionalDependencies:
       bare-buffer: 3.7.4
@@ -9379,14 +9379,14 @@ snapshots:
 
   bare-path@3.1.3: {}
 
-  bare-stream@2.13.4(bare-buffer@3.7.4)(bare-events@2.10.1):
+  bare-stream@2.13.4(bare-buffer@3.7.4)(bare-events@2.10.2):
     dependencies:
       b4a: 1.9.0
       streamx: 2.28.1
       teex: 1.0.1
     optionalDependencies:
       bare-buffer: 3.7.4
-      bare-events: 2.10.1
+      bare-events: 2.10.2
     transitivePeerDependencies:
       - react-native-b4a
 
@@ -10125,7 +10125,7 @@ snapshots:
 
   events-universal@1.0.1:
     dependencies:
-      bare-events: 2.10.1
+      bare-events: 2.10.2
     transitivePeerDependencies:
       - bare-abort-controller
 
