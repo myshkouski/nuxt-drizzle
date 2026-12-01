@@ -13,10 +13,10 @@ allowBuilds:
 
 catalogs:
   default:
-    "@nuxt/kit": ^4.5.2
-    "@nuxt/schema": ^4.5.2
-    nitro-drizzle: ^0.3.0
-    nuxt: ^4.5.2
+    "@nuxt/kit": ^4.7.0
+    "@nuxt/schema": ^4.7.0
+    nitro-drizzle: ^0.3.1
+    nuxt: ^4.7.0
   drivers:
     "@electric-sql/pglite": ^0.5.1
     better-sqlite3: ^12.10.0
@@ -29,5 +29,29 @@ minimumReleaseAgeExclude:
   - "@nuxt/schema@4.5.2"
   - "@nuxt/vite-builder@4.5.2"
   - nuxt@4.5.2
-  - nitro-drizzle@0.3.0-beta.6 || 0.3.0
+  - nitro-drizzle@0.3.0-beta.6 || 0.3.0 || 0.3.1
   - esbuild@0.24.3 || 0.28.1
+  - "@oxfmt/binding-android-arm-eabi@0.81.0"
+  - "@oxfmt/binding-android-arm64@0.81.0"
+  - "@oxfmt/binding-darwin-arm64@0.81.0"
+  - "@oxfmt/binding-darwin-x64@0.81.0"
+  - "@oxfmt/binding-freebsd-x64@0.81.0"
+  - "@oxfmt/binding-linux-arm-gnueabihf@0.81.0"
+  - "@oxfmt/binding-linux-arm-musleabihf@0.81.0"
+  - "@oxfmt/binding-linux-arm64-gnu@0.81.0"
+  - "@oxfmt/binding-linux-arm64-musl@0.81.0"
+  - "@oxfmt/binding-linux-ppc64-gnu@0.81.0"
+  - "@oxfmt/binding-linux-riscv64-gnu@0.81.0"
+  - "@oxfmt/binding-linux-riscv64-musl@0.81.0"
+  - "@oxfmt/binding-linux-s390x-gnu@0.81.0"
+  - "@oxfmt/binding-linux-x64-gnu@0.81.0"
+  - "@oxfmt/binding-linux-x64-musl@0.81.0"
+  - "@oxfmt/binding-openharmony-arm64@0.81.0"
+  - "@oxfmt/binding-win32-arm64-msvc@0.81.0"
+  - "@oxfmt/binding-win32-ia32-msvc@0.81.0"
+  - "@oxfmt/binding-win32-x64-msvc@0.81.0"
+  - oxfmt@0.81.0
+
+overrides:
+  esbuild@<=0.24.2: ^0.25.0
+  minimatch@>=7.0.0 <11.0.1: ^11.0.1
