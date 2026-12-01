@@ -283,6 +283,10 @@ importers:
       tailwindcss:
         specifier: ^4.3.3
         version: 4.3.5
+    devDependencies:
+      defu:
+        specifier: ^6.1.7
+        version: 6.1.7
 
   playground:
     dependencies:
