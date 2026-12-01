@@ -17,12 +17,13 @@ import {
 } from "nitro-drizzle/module";
 import type { MaybePromise, VirtualModules } from "nitro-drizzle/shared";
 import { join, resolve } from "pathe";
+import { name } from "nuxt-drizzle/package.json" with { type: "json" };
 
 export type { ModuleOptions };
 
 export default defineNuxtModule<ModuleOptions>({
   meta: {
-    name: "nuxt-drizzle",
+    name,
     configKey: "drizzle",
   },
   async setup(moduleOptions, nuxt) {
