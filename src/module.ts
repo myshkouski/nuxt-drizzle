@@ -4,7 +4,7 @@ import {
   resolveModule,
   resolveAlias,
   logger,
-  addServerPlugin,
+  addNitroPlugin,
   addServerTemplate,
   addTypeTemplate,
 } from "@nuxt/kit";
@@ -39,6 +39,7 @@ export default defineNuxtModule<ModuleOptions>({
       cwd: process.cwd(),
       resolver,
       baseDir,
+      // @ts-expect-error
       logger,
       configPattern: moduleConfig.configPattern,
       datasources: { ...moduleConfig.datasources },
@@ -53,7 +54,7 @@ export default defineNuxtModule<ModuleOptions>({
 
       plugins(plugins) {
         plugins.forEach((plugin) => {
-          addServerPlugin(resolveModule(plugin));
+          addNitroPlugin(resolveModule(plugin));
         });
       },
 
@@ -66,7 +67,7 @@ export default defineNuxtModule<ModuleOptions>({
         });
       },
 
-      declarations(declarations): MaybePromise<void> {
+      types(declarations): MaybePromise<void> {
         const typesDir = join(nuxt.options.buildDir, "types");
 
         Object.entries(declarations.shared).forEach(([filename, contents]) => {
