@@ -21,9 +21,6 @@
     "type": "git",
     "url": "git+https://github.com/myshkouski/nuxt-drizzle.git"
   },
-  "workspaces": [
-    "playground"
-  ],
   "files": [
     "dist"
   ],
